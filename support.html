@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Biblemaxxing</title>
+<meta name="description" content="Help with Biblemaxxing: the lock, Screen Time permission, plans and pacing, translations, subscriptions, and how to reach a human.">
+<style>
+  :root {
+    --bg: #0e0e10; --card: #1b1b1e; --ink: #f2efe6; --muted: #9a9383; --gold: #d9ab52;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  .serif { font-family: "New York", ui-serif, Georgia, "Times New Roman", serif; }
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px; }
+  nav { display: flex; align-items: center; gap: 10px; padding: 12px 0 40px; font-weight: 800; }
+  .crown { width: 20px; height: 20px; fill: var(--gold); }
+  .bm-max { color: var(--gold); }
+  h1 { font-size: 34px; margin-bottom: 6px; }
+  .date { color: var(--muted); font-size: 14px; margin-bottom: 36px; }
+  .tldr {
+    background: var(--card); border: 1px solid rgba(242,239,230,0.1);
+    border-left: 3px solid var(--gold);
+    border-radius: 14px; padding: 20px 22px; margin-bottom: 40px; font-size: 17px;
+  }
+  h2 { font-size: 20px; margin: 34px 0 10px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; color: var(--ink); }
+  p, li { color: var(--muted); font-size: 16px; }
+  p strong, li strong { color: var(--ink); }
+  ul, ol { padding-left: 22px; margin: 10px 0; }
+  li { margin-bottom: 6px; }
+  footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid rgba(242,239,230,0.08); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <svg class="crown" viewBox="0 0 24 24"><path d="M3 8l4 4 5-6 5 6 4-4v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8z"/></svg>
+    <a href="index.html" style="color:inherit"><span>bible</span><span class="bm-max">maxxing</span></a>
+  </nav>
+
+  <h1 class="serif">Support</h1>
+  <div class="date">Biblemaxxing for iOS</div>
+
+  <div class="tldr">
+    <strong>Email <a href="mailto:biblemaxxing@proton.me">biblemaxxing@proton.me</a> and a real person will answer.</strong>
+    There's no ticket system and no bot — it's a small operation, and every message is read. If you're writing about the lock not working, send from <em>Profile → Contact support</em> inside the app: it fills in the few settings we'd otherwise have to ask you about, and you can read and edit all of it before it sends.
+  </div>
+
+  <h2>The lock isn't working</h2>
+  <p>Almost always one of three things. Open <strong>Profile</strong> in the app and check them in order:</p>
+  <ol>
+    <li><strong>Screen Time access.</strong> The Lock section will say whether it's granted. If it isn't, tap <em>Grant Screen Time access</em> and accept Apple's sheet. If you declined it earlier, that button is how you get asked again — the iOS Settings app has no toggle for it.</li>
+    <li><strong>At least one app chosen.</strong> Under <em>Locked apps</em>, tap <em>Apps</em>. If nothing is selected, nothing can be shielded. Whole categories work too, and are usually the better choice.</li>
+    <li><strong>Premium active.</strong> Reading is free forever, but the lock is the paid part — and if a subscription lapses, every shield stands down on purpose rather than trapping your apps. Check the Subscription section, and use <em>Restore purchases</em> if you've reinstalled or changed devices.</li>
+  </ol>
+  <p>If all three look right, tap <strong>Re-arm lock now</strong>. Still stuck? Email us from <em>Profile → Contact support</em> so we can see the settings without a game of twenty questions.</p>
+
+  <h3>The shield appeared but showed no verse</h3>
+  <p>Update to the latest version. Early builds could run out of pre-loaded passages after a day of reading only at the lock screen; the app now keeps about a week queued and refills itself in the background.</p>
+
+  <h3>The lock stopped asking me to read in the app</h3>
+  <p>That's the <em>In the app, then at the door</em> mode working as designed: it holds the first unlock of each day until you've begun your reading, then lets passages meet you at the lock for the rest of the day. If you'd rather be sent to the app every single time, choose <strong>In the app, every time</strong> under Profile → Lock intensity.</p>
+
+  <h2>Reading and pacing</h2>
+
+  <h3>What if I miss a day?</h3>
+  <p>Nothing breaks. One missed day a week is forgiven and your streak survives it. The reading is spread back across the days that remain, so today's portion may rise by a verse or two — you'll see <em>"+N catching up"</em> when it does. If you fall far enough behind that your finish date stops being honest, the app offers to move the date rather than pretend.</p>
+
+  <h3>Can I change my plan, finish date, or translation?</h3>
+  <p>All three, any time, in Profile — and your place is kept. Changing translation lands you on the same chapter you were already reading.</p>
+
+  <h3>Which translations are included?</h3>
+  <p>Five, all offline and all included at no extra cost: the <strong>Berean Standard Bible</strong>, <strong>King James Version</strong>, and <strong>World English Bible</strong> (66 books), plus the <strong>Douay-Rheims</strong> and <strong>Catholic Public Domain Version</strong> (all 73, with the deuterocanon). Catholic editions use Vulgate psalm numbering, and the app's chapter summaries follow it correctly.</p>
+
+  <h3>I think a verse or a summary is wrong</h3>
+  <p>Please tell us — include the book, chapter, verse, and translation. Scripture text comes from public-domain editions, and the one-line chapter summaries are written by hand, so mistakes are ours to fix.</p>
+
+  <h2>Subscriptions</h2>
+
+  <h3>What does it cost?</h3>
+  <p>Reading the Bible in the app is free forever. The lock is the subscription, with a 7-day free trial on the annual plans. Exact prices are shown in your own currency on the paywall and in the App Store listing.</p>
+
+  <h3>How do I cancel?</h3>
+  <p><em>Profile → Manage subscription</em>, or the Subscriptions screen in Apple's Settings app. Cancelling never traps your apps: when a subscription ends, every shield stands down automatically. You keep access until the period you've paid for runs out.</p>
+
+  <h3>Refunds</h3>
+  <p>All purchases are processed by Apple, so refunds are handled by Apple — request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If something went wrong on our side, email us anyway and we'll help you make the case.</p>
+
+  <h3>I paid but Premium isn't active</h3>
+  <p>Tap <em>Profile → Restore purchases</em> first; that resolves nearly every case, including reinstalls and new devices. Make sure you're signed in with the same Apple ID that made the purchase. If it still won't unlock, email us.</p>
+
+  <h2>Your data</h2>
+  <p>Your reading, highlights, streaks, and locked-app choices live on your device. There's no account and no server to send them to, and Apple's Screen Time framework gives the app opaque tokens — it cannot see which apps you picked, and neither can we. Full details in the <a href="privacy.html">Privacy Policy</a>.</p>
+  <p>To erase your progress, use <em>Profile → Reset reading progress</em>. Deleting the app removes everything it stored.</p>
+
+  <h2>Still stuck?</h2>
+  <p>Email <a href="mailto:biblemaxxing@proton.me">biblemaxxing@proton.me</a>. Tell us your iPhone model, iOS version, and what you expected to happen — or just send from <em>Profile → Contact support</em> in the app, which includes all of that for you.</p>
+
+  <footer>
+    © 2026 REFINE JOURNAL LLC · <a href="index.html">biblemaxxing.app</a> · <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</div>
+</body>
+</html>
